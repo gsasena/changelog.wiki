@@ -1,10 +1,8 @@
-# 🏠 Selamat Datang di Wiki Proyek [Nama Proyek Anda]
-
-[Tambahkan logo atau gambar utama proyek di sini jika perlu.]
+# 🏠 Selamat Datang di Wiki Proyek `CHANGE LOG`
 
 ## 🚀 Ringkasan Proyek
 
-Proyek ini bertujuan untuk menyelesaikan [jelaskan tujuan utama proyek secara singkat, misal: *membuat sistem manajemen inventaris berbasis cloud*]. Wiki ini adalah panduan lengkap mengenai cara menggunakan, berkontribusi, dan memahami struktur proyek.
+Proyek ini bertujuan untuk menyelesaikan hal Pencatatan Perubahan, yang meliputi pengunggahan tambahan, pengubahan file, ataupun penghapusan file. Wiki ini adalah panduan lengkap mengenai cara menggunakan, berkontribusi, dan memahami struktur proyek.
 
 ## 📌 Daftar Isi Utama
 

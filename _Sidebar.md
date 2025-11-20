@@ -3,7 +3,7 @@
 File ini akan muncul di sidebar dan sangat penting untuk navigasi. Buat file ini di repositori Wiki Anda dengan nama **`_Sidebar.md`** (huruf besar sensitif).
 
 ```markdown
-## 📖 Dokumentasi Utama
+# 📖 Dokumentasi Utama
 
 * [Halaman Utama](Home)
 * [Panduan Instalasi](Panduan-Instalasi)

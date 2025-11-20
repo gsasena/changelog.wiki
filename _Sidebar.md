@@ -1,5 +1,3 @@
----
-
 ## 🧭 Contoh Navigasi Kustom (`_Sidebar.md`)
 
 File ini akan muncul di sidebar dan sangat penting untuk navigasi. Buat file ini di repositori Wiki Anda dengan nama **`_Sidebar.md`** (huruf besar sensitif).

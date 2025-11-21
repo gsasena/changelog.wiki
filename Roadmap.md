@@ -33,3 +33,10 @@ class HelloWorld{
     }
 }
 ```
+
+| Nama | Usia |
+|------|------|
+| Adam |  965 |
+| Hawa |  903 |
+| Set  |  897 |
+

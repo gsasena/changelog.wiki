@@ -6,8 +6,8 @@ Aku *sedang* belajar **menulis** dengan [markdown](https://en.wikipedia.org/wiki
 * PL
     * Kejadian
     * Keluaran
-    - Imamat
-    - Bilangan
+        - Imamat
+        - Bilangan
 * PB
     * Matius
     * Markus

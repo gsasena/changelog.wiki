@@ -23,3 +23,5 @@ List PB
 * [ ] Lewi
 * [x] Yehuda
 * [ ] Simeon
+
+> ini adalah kalimat quotes dengan disertai efek inline pada teks sbb `PERHATIKAN YA`

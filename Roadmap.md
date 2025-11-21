@@ -25,3 +25,11 @@ List PB
 * [ ] Simeon
 
 > ini adalah kalimat quotes dengan disertai efek inline pada teks sbb `PERHATIKAN YA`
+
+```java
+class HelloWorld{
+    public static void main(String[] argumen){
+        System.out.println("Hello World!");
+    }
+}
+```

@@ -45,3 +45,16 @@ ini adalah batas
 ---
 
 Most inline <abbr title="Hypertext Markup Language">HTML</abbr> tags are supported.
+
+```flow 
+st=>start: Start:> google [blank]
+e=>end:>google
+opl=>operation: My Operation
+subl=>subrountine: My subrountine
+cond=>condition: Yes or No? :> google 
+io=inputoutput: catch something
+
+st->opl->cond
+cond(yes)->io->e
+cond(no)->subl(right)->opl
+```

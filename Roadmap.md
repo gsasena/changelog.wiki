@@ -49,4 +49,4 @@ Most inline <abbr title="Hypertext Markup Language">HTML</abbr> tags are support
 > [!IMPORTANT]
 > Key information users need to know to achieve their goal.
 
-The background color is `#ffffff` for light mode and `#000000` for dark mode.
+The background color is `#71adb9` for light mode and `#8b71b9` for dark mode.

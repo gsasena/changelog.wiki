@@ -40,3 +40,6 @@ class HelloWorld{
 | Hawa |  903 |
 | Set  |  897 |
 
+---
+ini adalah batas
+---

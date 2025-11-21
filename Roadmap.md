@@ -17,3 +17,9 @@ List PB
 2. Markus
 3. Lukas
 4. Yohanes 
+
+** Urutan suku Israel **
+[x] Ruben
+[ ] Lewi
+[x] Yehuda
+[ ] Simeon

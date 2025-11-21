@@ -49,4 +49,4 @@ Most inline <abbr title="Hypertext Markup Language">HTML</abbr> tags are support
 > [!IMPORTANT]
 > Key information users need to know to achieve their goal.
 
-The background color is `#71adb9` for light mode and `#8b71b9` for dark mode.
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)

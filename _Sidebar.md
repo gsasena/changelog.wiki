@@ -9,7 +9,7 @@
 * [[Login Petugas/Admin]]
 
 ### Dokumentasi Teknis
-* [[Arsitektur Sistem]]
+* [[Roadmap]]
 * [[Instalasi Server]]
 * [[API & Integrasi]]
 

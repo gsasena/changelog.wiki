@@ -4,7 +4,7 @@
 * [[Kontak & Bantuan]]
 
 ### Panduan Pengguna
-* [[Panduan-Instalasi]]
+* [[Panduan_Instalasi]]
 * [[Pantau Peta Bencana]]
 * [[Login Petugas/Admin]]
 
